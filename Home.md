@@ -2,7 +2,8 @@
 <p align="center"><em> Compiled by iCreateSoftware  <em></p>
 
 # **Introduction**
-  Intro
+ 
+# **Documentation**
 
-
+[SRS Document V1](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8683300/SRS.Document.V1.pdf)
 
