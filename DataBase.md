@@ -11,7 +11,8 @@
 # Quick Run of the DataBase
 
 1. Install Docker on your system
-2. yarn prisma add @prisma/client
-3. docker compose up -d -Start the DB
-4. yarn prisma generate -prepare the prisma schema
+2. yarn add prisma //to add prisma
+2. yarn add @prisma/client  //this is what you'll need to communicate with the database
+3. docker compose up -d //to Start the DB
+4. yarn prisma generate //to prepare the prisma schema
 5. npx prisma studio -to view the database using prisma studios
