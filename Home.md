@@ -2,6 +2,8 @@
 <p align="center"><em> Compiled by iCreateSoftware  <em></p>
 
 # **Introduction**
+
+This is IcreateSoftware's wiki page. All details regarding our code should be here.
  
 # **Documentation**
 
