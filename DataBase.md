@@ -6,7 +6,7 @@
 
 # DataBase Schema
 
-
+![Entity Relationship Diagram1](https://user-images.githubusercontent.com/78546122/169606907-48d6692c-c3ac-4484-8bfe-550ccc573c62.jpg)
 
 # Quick Run of the DataBase
 
