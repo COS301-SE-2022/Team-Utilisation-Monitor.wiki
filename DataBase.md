@@ -86,4 +86,4 @@ const person_1=await prisma.company.create({
 
 
     })
-
+}
