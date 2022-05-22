@@ -15,7 +15,7 @@
 2. yarn add @prisma/client  //this is what you'll need to communicate with the database
 3. yarn prisma generate //to prepare the prisma schema
 4. docker compose up -d //to Start the DB
-5. npx prisma studio -to view the database using prisma studios
+5. npx prisma studio //to view the database using prisma studios
 
 # Example Create Query
 
