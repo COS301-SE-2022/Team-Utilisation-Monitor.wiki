@@ -11,6 +11,7 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
 
 # **Architecture**
 
+
 # **DataBase**
 [DataBase](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/DataBase)
 
