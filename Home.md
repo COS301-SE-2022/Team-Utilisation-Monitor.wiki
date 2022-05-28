@@ -9,6 +9,8 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
 
 [SRS Document V1](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8683300/SRS.Document.V1.pdf)
 
+[team-utilisation-cilicitaion_v1.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8790555/team-utilisation-cilicitaion_v1.pdf)
+
 # **Architecture**
 
 [Architecture_v1](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/Architecture_v1#structure)
