@@ -11,6 +11,8 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
 
 [team-utilisation-cilicitaion_v1.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8790555/team-utilisation-cilicitaion_v1.pdf)
 
+[services_v1.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8791618/services_v1.pdf)
+
 # **Architecture**
 
 [Architecture_v1](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/Architecture_v1#structure)
