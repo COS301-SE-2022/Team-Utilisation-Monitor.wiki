@@ -17,6 +17,9 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
 
 [Utilisation 1.txt](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8801314/Utilisation.1.txt)
 
+[team-utilisation-citisation_v3.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8813870/team-utilisation-citisation_v3.pdf)
+
+
 
 # **Architecture**
 
