@@ -1,5 +1,6 @@
+# Architecture_v3 
 
-
+![Architecture_v3](https://user-images.githubusercontent.com/78546122/171777541-25d46fcd-689d-4e1e-b293-9ce9517db7c2.jpg)
 
 ### Patterns used:
 
