@@ -7,19 +7,27 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
  
 # **Documentation**
 
+### SRS Documents
+
 [SRS Document V1](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8683300/SRS.Document.V1.pdf)
+
+### Cilicitations
 
 [team-utilisation-cilicitaion_v1.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8790555/team-utilisation-cilicitaion_v1.pdf)
 
-[services_v1.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8791618/services_v1.pdf)
-
 [team-utilisation-cilicitaion_v2.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8801311/team-utilisation-cilicitaion_v2.pdf)
-
-[Utilisation 1.txt](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8801314/Utilisation.1.txt)
 
 [team-utilisation-citisation_v3.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8813870/team-utilisation-citisation_v3.pdf)
 
+### Services Documents
 
+[services_v1.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8791618/services_v1.pdf)
+
+[services_v2.pdf](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8847602/services_v1.pdf)
+
+### Other
+
+[Utilisation 1.txt](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/files/8801314/Utilisation.1.txt)
 
 # **Architecture**
 
