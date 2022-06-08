@@ -4,6 +4,9 @@
 # **Introduction**
 
 This is IcreateSoftware's wiki page. All details regarding our code should be here.
+
+# **Project Board
+ Link:https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/projects/2
  
 # **Documentation**
 
