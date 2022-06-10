@@ -43,6 +43,8 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
 
 [Architecture_v3](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/Architecture_v3#structure)
 
+[Architecture_v4](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/Architecture_v4#structure)
+
 # **DataBase**
 [DataBase_v1](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/DataBase)
 
