@@ -54,5 +54,9 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
 
 [DataBase_v4](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/DataBase_v4)
 
+# **Diagrams**
+
+[Diagrams Page](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/Diagrams)
+
 
 
