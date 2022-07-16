@@ -1,0 +1,37 @@
+# How to run the Microservice-Authentication
+
+Hello, Friends! I shall show you how to run the microservice-authentication
+
+**WARNING: PLEASE MAKE SURE THAT YOU HAVE AT LEAST 3GB of Free Space. THE CONTAINER IS BIG!
+AS A RESULT YOUR PC MIGHT SLOW DOWN OR CRASH IF YOU DON'T HAVE ENOUGH SPACE. YOU HAVE BEEN 
+WARNED.**
+
+* Run/type **"yarn prisma reset"** (without the quotation marks). This is Database_v5. YOU WILL LOOSE ALL DATA
+
+* Open the terminal inside the root folder **"Microservice-Authentication"**. In VS Code, right click the folder **Microservice-Authentication** and scroll down where it shall say, "Open integrated terminal"
+
+* simple type **"docker-compose up -d"** (without quotation marks). This will transfer the nestjs and postgres image to the container: **microservice-authentication.** Open Docker Desktop to view the container.
+
+* **authentication** is the postgres Database.
+
+* **api-authentication-1** is the microservice i.e a nest application
+
+* That's it. Run the application (nx serve) and see what happens
+
+# How to view the database in the container.
+
+* Open Docker Desktop.
+
+* Expand the container **microservice-authentication.**
+
+* Hover over **authentication** container, and click on a square icon name **Open in Terminal**
+
+* In the terminal, type **psql -h localhost -p 5432 -U icreatesoftware authentication**
+
+* **authentication=#** tells you, you are in the Database.
+
+* Now you can perform those queries we learned in COS221 e.g **SELECT * from user_details;** **(With the ";". It's important!)** will show you all the data in the database.
+
+
+
+
