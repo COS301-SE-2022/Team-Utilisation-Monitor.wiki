@@ -18,6 +18,16 @@ WARNED.**
 
 * That's it. Run the application (nx serve) and see what happens
 
+# Migrating the Database inside the container
+
+* Open Docker Desktop.
+
+* Expand the container **microservice-authentication.**
+
+* Hover over **api-authentication-1** container, and click on a square icon named **Open in Terminal**
+
+* Run/type **yarn prisma migrate dev**. This will transfer the schema to the database running in **authentication** container.
+
 # How to view the database in the container.
 
 * Open Docker Desktop.
