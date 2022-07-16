@@ -24,7 +24,7 @@ WARNED.**
 
 * Expand the container **microservice-authentication.**
 
-* Hover over **authentication** container, and click on a square icon name **Open in Terminal**
+* Hover over **authentication** container, and click on a square icon named **Open in Terminal**
 
 * In the terminal, type **psql -h localhost -p 5432 -U icreatesoftware authentication**
 
