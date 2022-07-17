@@ -10,6 +10,8 @@ WARNED.**
 
 * Open the terminal inside the root folder **"Microservice-Authentication"**. In VS Code, right click the folder **Microservice-Authentication** and scroll down where it shall say, "Open integrated terminal"
 
+* Inside **MicroService-Authentication**, run **yarn install**
+
 * simple type **"docker-compose up -d"** (without quotation marks). This will transfer the nestjs and postgres image to the container: **microservice-authentication.** Open Docker Desktop to view the container.
 
 * **authentication** is the postgres Database.
