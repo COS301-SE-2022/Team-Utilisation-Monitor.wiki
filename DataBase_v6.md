@@ -6,3 +6,5 @@
 - Added the utilisation schema. This is the weekly utilisation for each individual user.
 
 - Removed the CompanyUtilisations schema - not needed.
+
+- Modified the Skills schema and added PersonOnSkills to facilitate the many-to-many relation.
