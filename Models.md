@@ -18,7 +18,7 @@ Scenario:
 
 The project is 50 hours long. Thus the number of hours that each employee should work is calculated as **Manhours/num_employees**</br>
 
-* 50/5=10 hours per employee
+* 50/5=10 hours per employee per week.
 
 Utilisation for a single employee will be: **hours_per_employee/max_work_week**
 
