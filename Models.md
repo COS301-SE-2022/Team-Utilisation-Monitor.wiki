@@ -3,8 +3,9 @@
 **Utilisation has 4 states**
 - Under-utilized (<0.5)
 - Fairly-utilized (>=0.5 && <0.75)
-- heavily-itilzed (>=0.75 && < 1)
-- Over-utilzed (>=1)
+- heavily-utilized (>=0.75 && < 1)
+- fully-utilized(=1)
+- Over-utilized (>1)
 
 Scenario:
 - project: KingFisher
@@ -29,13 +30,10 @@ Scenario:
 
 - Team: Task force 141
 - projects: prisoner627 (50), Chernobyl (20), manhunter(10), overlord (34)
-- team_metric: 150 hours. A team shouldn't be expected to work more than 150 hours i.e **37.5 hours per week * 4 months=150 hours**
-
-**team_metric is just a number. And can be adjusted based on the company. Like the 37.5 hours, it's there to benchmark the teams**
 
 ### Methodology
 
-![utilisation_model drawio](https://user-images.githubusercontent.com/78546122/179870626-08eb486d-c629-4f62-b2e8-b8db47b2bac7.png)
+![utilisation_model drawio (1)](https://user-images.githubusercontent.com/78546122/179876598-1aa52fb7-7951-4f6c-b3b3-bc203db03d6b.png)
 
 we've got 4 project in this team (141). In total each member is expected to work:
 
@@ -45,7 +43,12 @@ In total, the team is working:
 
 - **22.8 * 5= 114 hours (141)**
 
-Utilisation = **114/150*100=76 % utilised. Thus, heavily-utilised.** We can add more projects to the team to give them more load.  
+- utilisation = total working hours of members/ total hours of the team's projects
+- Utilisation = **114/(50+20+10) * 100=100 % utilised. Thus, fully-utilised.** 
+
+- **Remember that, the members are part of other projects as well, while their utilisation<=37.5. So it's not going to be a perfect 100.**
+- **This is a perfect 100 because they are all members of the same team**
+
 
 
 
