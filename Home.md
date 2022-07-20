@@ -66,5 +66,10 @@ This is IcreateSoftware's wiki page. All details regarding our code should be he
 
 [Tutorials](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/Tutorials)
 
+# **Models**
+
+[Models](https://github.com/COS301-SE-2022/Team-Utilisation-Monitor/wiki/Models)
+
+
 
 
