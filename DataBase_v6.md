@@ -1,5 +1,5 @@
 
-![Entity Relationship Diagram1](https://user-images.githubusercontent.com/78546122/179855143-954fa963-e7a6-4831-b4c3-572eabb54881.jpg)
+![capstone_schema_v6](https://user-images.githubusercontent.com/78546122/179878766-a1df89f9-973d-4802-b129-0faf6474c263.jpg)
 
 ### What's new
 
