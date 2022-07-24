@@ -6,7 +6,7 @@ Hello, Friends! I shall show you how to run the microservice-authentication
 AS A RESULT YOUR PC MIGHT SLOW DOWN OR CRASH IF YOU DON'T HAVE ENOUGH SPACE. YOU HAVE BEEN 
 WARNED.**
 
-* Run/type **"yarn prisma reset"** (without the quotation marks). This is Database_v5. YOU WILL LOOSE ALL DATA
+* Run/type **"yarn prisma migrate reset"** (without the quotation marks). This is Database_v5. YOU WILL LOOSE ALL DATA
 
 * Open the terminal inside the root folder **"Microservice-Authentication"**. In VS Code, right click the folder **Microservice-Authentication** and scroll down where it shall say, "Open integrated terminal"
 
