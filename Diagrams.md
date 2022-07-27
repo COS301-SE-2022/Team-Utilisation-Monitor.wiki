@@ -5,3 +5,8 @@
 # Approve Project Diagram
 
 ![approve_project drawio](https://user-images.githubusercontent.com/78546122/180007082-79184836-4b61-49e0-b1cd-5165079ffcca.png)
+
+# Updating utilisation Graphs
+
+![utilisation_api_model drawio](https://user-images.githubusercontent.com/78546122/181274864-fe64e03d-b0a5-4e7b-8abf-895c43fc178e.png)
+
