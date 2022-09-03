@@ -49,6 +49,12 @@ In total, the team is working:
 - **Remember that, the members are part of other projects as well, while their utilisation<=37.5. So it's not going to be a perfect 100.**
 - **This is a perfect 100 because they are all members of the same team**
 
+# Deployment Model
+
+![deployment_model drawio (1)](https://user-images.githubusercontent.com/78546122/188276762-6f1c369f-d6f1-4982-8663-ea2340d74537.png)
+
+
+
 
 
 
