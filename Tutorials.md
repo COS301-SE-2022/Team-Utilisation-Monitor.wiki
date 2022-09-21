@@ -44,6 +44,12 @@ WARNED.**
 
 * Now you can perform those queries we learned in COS221 e.g **SELECT * from user_details;** **(With the ";". It's important!)** will show you all the data in the database.
 
+# How to delete from the authentication_db
+
+* e.g DELETE FROM user_details WHERE username='jezza@gmail.com';
+
+jezza@gmail.com is a valid email address.
+
 
 
 
